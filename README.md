@@ -2,7 +2,7 @@
 
 Super Mario 64 castle grounds in Black Ops II Zombies, ported from WaffleDew's Black Ops III map.
 
-**Download:** [Releases](https://github.com/sirseags-dev/super-mario-64-zombies-bo2/releases/latest), file `zm_sm64_v1.0.1_release_2026-12-21.zip`.
+**Download:** [Releases](https://github.com/sirseags-dev/super-mario-64-zombies-bo2/releases/latest), file `zm_sm64_v1.0.2_release_2026-12-22.zip`.
 
 ```text
 INSTALL
